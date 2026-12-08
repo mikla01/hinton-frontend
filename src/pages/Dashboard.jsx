@@ -7,6 +7,7 @@ import {
   Check,
   CheckCircle2,
   Clock,
+  ExternalLink,
   FileText,
   Mail,
   Sparkles,
@@ -132,9 +133,20 @@ export default function Dashboard() {
                 <div className="min-w-0">
                   <p className="font-medium text-ink dark:text-ink-dark">{a.title}</p>
                   <p className="text-xs text-ink-muted dark:text-ink-dark-muted">
-                    {a.due_date ? `${t("plan.due")}: ${a.due_date} · ` : ""}
+                    {a.source_email_received_at ? `${fmtDateTime(a.source_email_received_at, i18n.language)} · ` : ""}
+                    {a.source_email_sender ? `${a.source_email_sender} · ` : ""}
                     {a.source_email_subject || a.source_document_title || a.notes || t("inbox.proposedAction")}
                   </p>
+                  {a.source_email_gmail_url && (
+                    <a
+                      href={a.source_email_gmail_url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-1 inline-flex items-center gap-1 text-[11px] font-semibold text-accent hover:underline dark:text-accent-dark"
+                    >
+                      {t("inbox.openInGmail")} <ExternalLink size={11} />
+                    </a>
+                  )}
                 </div>
                 <div className="flex shrink-0 items-center gap-1.5">
                   <button
