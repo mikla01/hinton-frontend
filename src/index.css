@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-paper font-sans text-ink antialiased dark:bg-paper-dark dark:text-ink-dark;
+}
+
+@layer utilities {
+  .bento-card {
+    @apply rounded-2xl border border-hairline bg-surface shadow-card dark:border-hairline-dark dark:bg-surface-dark dark:shadow-card-dark;
+  }
+}

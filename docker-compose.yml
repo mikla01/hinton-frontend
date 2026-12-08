@@ -1,0 +1,17 @@
+# HINTON Frontend (Nginx serving built SPA + proxying /api to hinton_backend).
+# Joins external `bet_network` alongside SMITH and Hermes.
+
+services:
+  hinton_frontend:
+    build:
+      context: .
+      args:
+        VITE_API_BASE_URL: /api
+    container_name: hinton_frontend
+    networks:
+      - bet_network
+    restart: unless-stopped
+
+networks:
+  bet_network:
+    external: true

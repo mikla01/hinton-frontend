@@ -1,0 +1,261 @@
+{
+  "app": {
+    "title": "HINTON",
+    "acronym": "Health · Inbox · Notes · Tasks · Obsidian · Notifications",
+    "shortTag": "Hint On"
+  },
+  "nav": {
+    "home": "Inicio",
+    "inbox": "Bandeja",
+    "plan": "Agenda",
+    "life": "Salud y Metas",
+    "settings": "Configuración",
+    "about": "Acerca de",
+    "menu": "Menú",
+    "logout": "Cerrar sesión",
+    "language": "Idioma",
+    "lightMode": "Modo claro",
+    "darkMode": "Modo oscuro",
+    "toggleTheme": "Cambiar tema"
+  },
+  "common": {
+    "add": "Agregar",
+    "save": "Guardar",
+    "saving": "Guardando…",
+    "saved": "Guardado",
+    "cancel": "Cancelar",
+    "loading": "Cargando…",
+    "viewAll": "Ver todo",
+    "approve": "Aprobar",
+    "confirm": "Confirmar",
+    "done": "Hecho",
+    "dismiss": "Descartar"
+  },
+  "priority": {
+    "LOW": "Baja",
+    "MEDIUM": "Media",
+    "HIGH": "Alta"
+  },
+  "quickAdd": {
+    "button": "Nueva acción",
+    "title": "Nueva acción rápida",
+    "placeholder": "Ej. Descargar resultados del laboratorio",
+    "notesPlaceholder": "Notas opcionales…"
+  },
+  "login": {
+    "welcome": "Bienvenido a HINTON",
+    "subtitle": "Inicia sesión para ver tus pistas del día, correos clave y recordatorios.",
+    "username": "Usuario",
+    "usernamePlaceholder": "tu_usuario",
+    "password": "Contraseña",
+    "submit": "Entrar",
+    "submitting": "Ingresando…",
+    "invalid": "Usuario o contraseña incorrectos.",
+    "heroHeadline": "Pistas claras para tu vida diaria, sin el ruido del correo.",
+    "heroBody": "HINTON lee tus correos personales importantes, pre-analiza PDFs confiables protegiendo tu privacidad y te avisa por Telegram solo cuando necesitas actuar.",
+    "pillInbox": "Gmail y PDFs confiables",
+    "pillAgenda": "Citas y acciones",
+    "pillPrivate": "Privado · Aislado por usuario"
+  },
+  "acceptInvite": {
+    "title": "Crea tu cuenta en HINTON",
+    "subtitle": "{{name}} te invitó. Tu espacio es 100% privado y aislado.",
+    "firstName": "Tu nombre",
+    "username": "Usuario",
+    "submit": "Crear cuenta",
+    "invalid": "Esta invitación es inválida o venció.",
+    "success": "Cuenta creada. Inicia sesión con tus credenciales."
+  },
+  "dashboard": {
+    "kicker": "Hint On · Centro de mando",
+    "greeting": "Hola, {{name}}",
+    "pendingHint": "Tienes {{count}} propuesta(s) detectadas por HINTON esperando tu aprobación.",
+    "allClearHint": "Todo al día. Sin propuestas pendientes en tu bandeja.",
+    "proposalsTitle": "Propuestas por aprobar",
+    "openActionsTitle": "Acciones abiertas",
+    "upcomingApptsTitle": "Próximas citas",
+    "recentEmailsTitle": "Correos clave recientes",
+    "recentDocsTitle": "Últimos PDFs analizados",
+    "noOpenActions": "No tienes acciones pendientes.",
+    "noAppts": "No hay citas próximas programadas.",
+    "noEmails": "Aún no hay correos analizados. Conecta tu Gmail en Configuración → Correo.",
+    "noDocs": "Aún no hay PDFs analizados. Sube uno en Bandeja → Documentos.",
+    "kpi": {
+      "proposals": "Por aprobar",
+      "openActions": "Acciones",
+      "appointments": "Citas",
+      "documents": "Documentos"
+    }
+  },
+  "inbox": {
+    "kicker": "Propuestas IA · Correos clave · PDFs confiables",
+    "title": "Bandeja",
+    "tabs": {
+      "proposals": "Por revisar",
+      "emails": "Correos clave",
+      "documents": "Documentos y PDFs"
+    },
+    "proposalsHeading": "Propuestas esperando tu decisión",
+    "proposalsHint": "HINTON nunca ejecuta cambios solo: aprueba, pospone o descarta con un clic.",
+    "noProposals": "Nada pendiente por revisar.",
+    "proposedAction": "Acción propuesta",
+    "proposedAppt": "Cita detectada",
+    "emailsHeading": "Correos filtrados de personas y fuentes confiables",
+    "emailsHint": "Se omiten campañas, newsletters y alertas bancarias que ya atiende SMITH.",
+    "needsReply": "Requiere respuesta",
+    "markReviewed": "Revisado",
+    "uploadTitle": "Pre-analizar un PDF confiable",
+    "uploadHint": "Se desbloquea con tus claves guardadas (o la que escribas aquí), se anonimiza con el PII Scrubber y se envía a Hermes.",
+    "sourcePlaceholder": "Origen (ej. Synlab, Colsanitas)",
+    "pdfPasswordPlaceholder": "Clave PDF (opcional)",
+    "analyze": "Analizar",
+    "markers": "biomarcadores",
+    "marker": "Biomarcador",
+    "value": "Resultado",
+    "reference": "Referencia",
+    "status": "Estado",
+    "doctorQuestions": "Preguntas sugeridas para tu consulta",
+    "medicalDisclaimer": "Pre-análisis informativo generado por IA como apoyo personal. No constituye diagnóstico ni asesoría médica profesional."
+  },
+  "plan": {
+    "kicker": "Acciones · Citas · Calendario",
+    "title": "Agenda",
+    "tabs": {
+      "actions": "Acciones",
+      "appointments": "Citas",
+      "calendar": "Calendario"
+    },
+    "filters": {
+      "OPEN": "Abiertas",
+      "DONE": "Hechas",
+      "ALL": "Todas"
+    },
+    "due": "Fecha límite",
+    "noDate": "Sin fecha",
+    "waitingOn": "Esperando a",
+    "newAppt": "Nueva cita",
+    "apptTitlePlaceholder": "Ej. Control medicina interna",
+    "providerPlaceholder": "Médico / Entidad",
+    "prepPlaceholder": "Preparación (ej. Ayuno de 8 horas, llevar resultados…)"
+  },
+  "calendar": {
+    "today": "Hoy",
+    "views": {
+      "3d": "3 días",
+      "7d": "7 días",
+      "month": "Mes"
+    }
+  },
+  "life": {
+    "kicker": "Salud · Biomarcadores · Obsidian · Metas",
+    "title": "Salud y Metas",
+    "biomarkersTitle": "Biomarcadores extraídos de tus PDFs",
+    "biomarkersHint": "Historial privado y aislado por usuario para preparar tus próximas consultas.",
+    "noBiomarkers": "Aún no hay biomarcadores registrados. Sube un resultado de laboratorio en Bandeja → Documentos.",
+    "date": "Fecha",
+    "next": {
+      "obsidianTitle": "Obsidian Vault (Git)",
+      "obsidianBody": "Exportación automática de resultados médicos y briefings a Markdown en tu repo Git privado, más seguimiento semanal de tus metas.",
+      "healthTitle": "Fitbit + Google Health Connect",
+      "healthBody": "Sincronización de sueño, frecuencia cardíaca, pasos y registros manuales para armar tu briefing 24h antes de cada cita.",
+      "mobileTitle": "Notificaciones Android",
+      "mobileBody": "Webhook seguro con token personal para capturar alertas de EPS y apps móviles vía Tasker o MacroDroid."
+    }
+  },
+  "settings": {
+    "kicker": "Privacidad · Correo · Hermes · Accesos",
+    "title": "Configuración",
+    "tabs": {
+      "general": "General y privacidad",
+      "mail": "Correo y fuentes",
+      "telegram": "Telegram (Hermes)",
+      "invites": "Invitaciones"
+    },
+    "name": "Nombre",
+    "email": "Correo electrónico",
+    "language": "Idioma",
+    "sessionTimeout": "Cierre por inactividad",
+    "privacySection": "Privacidad y protección de datos sensibles",
+    "piiLabel": "Activar PII Scrubber antes del LLM",
+    "piiHint": "Anonimiza tu nombre, cédula, correos y teléfonos antes de enviar texto a Hermes/LLM.",
+    "nationalId": "Cédula / Documento (cifrado, para anonimizar y desbloquear PDFs)",
+    "nationalIdPlaceholder": "Opcional — se guarda cifrado con Fernet",
+    "ignoreFinanceLabel": "Ignorar correos bancarios y DIAN (exclusión mutua con SMITH)",
+    "ignoreFinanceHint": "Evita analizar avisos financieros que ya gestiona SMITH.",
+    "tgAlertsLabel": "Recibir alertas y botones rápidos en Telegram vía Hermes",
+    "consentHealthLabel": "Autorizo el procesamiento privado de mis documentos médicos (Ley 1581/2012)",
+    "consentHealthHint": "Solo tú puedes ver estos documentos; nunca se comparten ni usan para otros fines.",
+    "mail": {
+      "title": "Buzón Gmail (IMAP)",
+      "hint": "Usa una contraseña de aplicación de Google. Se guarda cifrada en base de datos.",
+      "appPassword": "Contraseña de aplicación",
+      "pdfPasswords": "Claves PDF (separadas por coma)",
+      "connect": "Conectar buzón",
+      "test": "Probar",
+      "scan": "Escanear ahora",
+      "scanQueued": "Escaneo iniciado en segundo plano."
+    },
+    "trusted": {
+      "title": "Fuentes confiables (auto-análisis de PDFs)",
+      "hint": "Dominios o correos de laboratorios, EPS, médicos o personas clave.",
+      "namePlaceholder": "Ej. Synlab / Colsanitas",
+      "domainPlaceholder": "ej. synlab.co o doctor@clinica.com"
+    },
+    "telegram": {
+      "title": "Vincular tu chat de Telegram en Hermes",
+      "hint": "Copia este comando y envíalo en tu chat actual de Hermes para recibir alertas de HINTON y usar /hinton.",
+      "rotate": "Rotar token",
+      "steps": "Tu token es personal y aislado. Ningún otro usuario puede ver tus datos desde su Telegram."
+    },
+    "invites": {
+      "title": "Invitaciones (registro cerrado)",
+      "hint": "Cada persona invitada obtiene su propio espacio completamente aislado.",
+      "create": "Generar enlace",
+      "linkReady": "Enlace de un solo uso (válido 15 días):",
+      "revoke": "Revocar",
+      "noPermission": "Solo el administrador puede emitir invitaciones."
+    }
+  },
+  "about": {
+    "kicker": "Health · Inbox · Notes · Tasks · Obsidian · Notifications",
+    "title": "Acerca de HINTON",
+    "loginLink": "Acerca de HINTON",
+    "privacyLink": "Privacidad y Hábeas Data",
+    "edition": "Edición privada por invitación",
+    "heroHeadline": "Hint On: pistas inteligentes para tu correo, salud y vida diaria.",
+    "heroBody": "Inspirado en Geoffrey Hinton, HINTON es un asistente personal privado y multiusuario diseñado para transformar correos, citas y resultados médicos en acciones claras sin ruido ni invasión de privacidad.",
+    "publicBar": {
+      "backToApp": "Ir a la app",
+      "backToLogin": "Volver a iniciar sesión"
+    },
+    "tabs": {
+      "overview": "Resumen",
+      "security": "Privacidad y seguridad",
+      "legal": "Marco legal (Colombia)",
+      "release": "Versión"
+    },
+    "creator": {
+      "kicker": "Creador y contacto directo",
+      "bio": "Proyecto personal independiente creado en Colombia por Miguel Clavijo. Privado, sin publicidad y sin comercialización de datos.",
+      "copy": "Copiar correo",
+      "copied": "Copiado"
+    },
+    "security": {
+      "title": "Aislamiento multiusuario y cero uso ajeno",
+      "p1": "Cada cuenta en HINTON es un espacio estrictamente aislado: únicamente tú, con tus credenciales personales, puedes ver tus correos, acciones, citas, PDFs y biomarcadores. Ningún otro usuario tiene acceso a tu información.",
+      "p2": "Miguel Clavijo no utiliza, analiza con fines comerciales, vende ni comparte tus datos personales o médicos bajo ninguna circunstancia.",
+      "p3": "Las contraseñas IMAP, claves PDF y documento de identidad se cifran en reposo (Fernet), y el PII Scrubber anonimiza identificadores personales antes de cualquier pre-análisis por LLM."
+    },
+    "legal": {
+      "title": "Marco legal colombiano (Hábeas Data y Datos Sensibles)",
+      "art15": "Constitución Política de Colombia (Art. 15): protege tu derecho fundamental a la intimidad personal y familiar y a conocer, actualizar y rectificar tu información.",
+      "ley1581": "Ley Estatutaria 1581 de 2012 y Decreto 1377 de 2013 (Art. 5 y 6 — Datos Sensibles): los documentos y biomarcadores de salud se tratan únicamente bajo autorización voluntaria del titular y para su uso personal exclusivo. Puedes revocar el consentimiento o solicitar eliminación total gratuita escribiendo a global.niclami@gmail.com.",
+      "ley1273": "Ley 1273 de 2009: protección de la información, acceso autenticado y custodia personal de credenciales.",
+      "medicalTitle": "Descargo de responsabilidad médica",
+      "medicalBody": "HINTON es una herramienta informativa personal de organización y preparación de consultas. Sus resúmenes, tablas de biomarcadores y preguntas sugeridas NO constituyen diagnóstico, prescripción ni asesoría médica profesional. Consulta siempre a tu médico tratante."
+    },
+    "release": {
+      "body": "Fase 1 operativa: multiusuario con invitaciones, escáner IMAP con exclusión mutua respecto a SMITH, desbloqueo de PDFs + OCR + PII Scrubber, integración bidireccional con Hermes (Telegram + LLM) y vistas responsivas ES/EN."
+    }
+  }
+}

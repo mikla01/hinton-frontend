@@ -1,0 +1,261 @@
+{
+  "app": {
+    "title": "HINTON",
+    "acronym": "Health · Inbox · Notes · Tasks · Obsidian · Notifications",
+    "shortTag": "Hint On"
+  },
+  "nav": {
+    "home": "Home",
+    "inbox": "Inbox",
+    "plan": "Schedule",
+    "life": "Health & Goals",
+    "settings": "Settings",
+    "about": "About",
+    "menu": "Menu",
+    "logout": "Log out",
+    "language": "Language",
+    "lightMode": "Light mode",
+    "darkMode": "Dark mode",
+    "toggleTheme": "Toggle theme"
+  },
+  "common": {
+    "add": "Add",
+    "save": "Save",
+    "saving": "Saving…",
+    "saved": "Saved",
+    "cancel": "Cancel",
+    "loading": "Loading…",
+    "viewAll": "View all",
+    "approve": "Approve",
+    "confirm": "Confirm",
+    "done": "Done",
+    "dismiss": "Dismiss"
+  },
+  "priority": {
+    "LOW": "Low",
+    "MEDIUM": "Medium",
+    "HIGH": "High"
+  },
+  "quickAdd": {
+    "button": "New action",
+    "title": "Quick action",
+    "placeholder": "e.g. Download lab results from portal",
+    "notesPlaceholder": "Optional notes…"
+  },
+  "login": {
+    "welcome": "Welcome to HINTON",
+    "subtitle": "Sign in to review your daily hints, key emails, and reminders.",
+    "username": "Username",
+    "usernamePlaceholder": "your_username",
+    "password": "Password",
+    "submit": "Sign in",
+    "submitting": "Signing in…",
+    "invalid": "Invalid username or password.",
+    "heroHeadline": "Calm, timely hints for real life — without inbox noise.",
+    "heroBody": "HINTON triages your personal emails, pre-analyzes trusted PDFs with PII scrubbing, and nudges you on Telegram only when action is needed.",
+    "pillInbox": "Gmail & trusted PDFs",
+    "pillAgenda": "Appointments & actions",
+    "pillPrivate": "Private · Isolated per user"
+  },
+  "acceptInvite": {
+    "title": "Create your HINTON account",
+    "subtitle": "{{name}} invited you. Your workspace is 100% private and isolated.",
+    "firstName": "First name",
+    "username": "Username",
+    "submit": "Create account",
+    "invalid": "This invitation is invalid or expired.",
+    "success": "Account created. Sign in with your credentials."
+  },
+  "dashboard": {
+    "kicker": "Hint On · Command center",
+    "greeting": "Hi, {{name}}",
+    "pendingHint": "You have {{count}} AI proposal(s) waiting for your approval.",
+    "allClearHint": "All caught up. No pending proposals in your inbox.",
+    "proposalsTitle": "Proposals awaiting approval",
+    "openActionsTitle": "Open actions",
+    "upcomingApptsTitle": "Upcoming appointments",
+    "recentEmailsTitle": "Recent key emails",
+    "recentDocsTitle": "Latest analyzed PDFs",
+    "noOpenActions": "No open actions right now.",
+    "noAppts": "No upcoming appointments scheduled.",
+    "noEmails": "No analyzed emails yet. Connect Gmail under Settings → Mail.",
+    "noDocs": "No analyzed PDFs yet. Upload one under Inbox → Documents.",
+    "kpi": {
+      "proposals": "To approve",
+      "openActions": "Actions",
+      "appointments": "Appointments",
+      "documents": "Documents"
+    }
+  },
+  "inbox": {
+    "kicker": "AI Proposals · Key Emails · Trusted PDFs",
+    "title": "Inbox",
+    "tabs": {
+      "proposals": "To review",
+      "emails": "Key emails",
+      "documents": "Documents & PDFs"
+    },
+    "proposalsHeading": "Proposals awaiting your decision",
+    "proposalsHint": "HINTON never acts silently: approve, snooze, or dismiss in one click.",
+    "noProposals": "Nothing pending review.",
+    "proposedAction": "Proposed action",
+    "proposedAppt": "Detected appointment",
+    "emailsHeading": "Filtered emails from real people & trusted sources",
+    "emailsHint": "Newsletters, promotions, and bank alerts handled by SMITH are skipped.",
+    "needsReply": "Needs reply",
+    "markReviewed": "Reviewed",
+    "uploadTitle": "Pre-analyze a trusted PDF",
+    "uploadHint": "Unlocked using your saved PDF passwords (or the one entered here), scrubbed for PII, and analyzed via Hermes.",
+    "sourcePlaceholder": "Source (e.g. Synlab, Clinic)",
+    "pdfPasswordPlaceholder": "PDF password (opt.)",
+    "analyze": "Analyze",
+    "markers": "biomarkers",
+    "marker": "Biomarker",
+    "value": "Result",
+    "reference": "Reference",
+    "status": "Status",
+    "doctorQuestions": "Suggested questions for your appointment",
+    "medicalDisclaimer": "AI-assisted informational pre-analysis for personal preparation only. Not medical diagnosis or professional advice."
+  },
+  "plan": {
+    "kicker": "Actions · Appointments · Calendar",
+    "title": "Schedule",
+    "tabs": {
+      "actions": "Actions",
+      "appointments": "Appointments",
+      "calendar": "Calendar"
+    },
+    "filters": {
+      "OPEN": "Open",
+      "DONE": "Done",
+      "ALL": "All"
+    },
+    "due": "Due",
+    "noDate": "No due date",
+    "waitingOn": "Waiting on",
+    "newAppt": "New appointment",
+    "apptTitlePlaceholder": "e.g. Internal medicine checkup",
+    "providerPlaceholder": "Doctor / Clinic",
+    "prepPlaceholder": "Preparation (e.g. 8h fasting, bring lab printouts…)"
+  },
+  "calendar": {
+    "today": "Today",
+    "views": {
+      "3d": "3 days",
+      "7d": "7 days",
+      "month": "Month"
+    }
+  },
+  "life": {
+    "kicker": "Health · Biomarkers · Obsidian · Goals",
+    "title": "Health & Goals",
+    "biomarkersTitle": "Biomarkers extracted from your PDFs",
+    "biomarkersHint": "Private per-user history to help prepare for upcoming doctor visits.",
+    "noBiomarkers": "No biomarkers recorded yet. Upload a lab PDF in Inbox → Documents.",
+    "date": "Date",
+    "next": {
+      "obsidianTitle": "Obsidian Vault (Git)",
+      "obsidianBody": "Automatic Markdown export of lab summaries and briefings to your private Git repo, plus weekly goal reviews.",
+      "healthTitle": "Fitbit + Google Health Connect",
+      "healthBody": "Sync sleep, resting HR, steps, and manual logs to build automatic 24h pre-visit briefings.",
+      "mobileTitle": "Android Notifications",
+      "mobileBody": "Secure per-user webhook capturing key health/EPS mobile alerts via Tasker or MacroDroid."
+    }
+  },
+  "settings": {
+    "kicker": "Privacy · Mail · Hermes · Access",
+    "title": "Settings",
+    "tabs": {
+      "general": "General & privacy",
+      "mail": "Mail & sources",
+      "telegram": "Telegram (Hermes)",
+      "invites": "Invitations"
+    },
+    "name": "Name",
+    "email": "Email",
+    "language": "Language",
+    "sessionTimeout": "Idle session timeout",
+    "privacySection": "Privacy & sensitive data safeguards",
+    "piiLabel": "Enable PII Scrubber before LLM calls",
+    "piiHint": "Masks your name, national ID, emails, and phones before sending text to Hermes/LLM.",
+    "nationalId": "National ID (encrypted, used for PII scrubbing & PDF unlocking)",
+    "nationalIdPlaceholder": "Optional — stored Fernet-encrypted",
+    "ignoreFinanceLabel": "Ignore bank & DIAN emails (mutual exclusion with SMITH)",
+    "ignoreFinanceHint": "Skips financial notifications already handled by SMITH.",
+    "tgAlertsLabel": "Receive Telegram alerts & quick buttons via Hermes",
+    "consentHealthLabel": "I consent to private processing of my health documents (Colombian Law 1581/2012)",
+    "consentHealthHint": "Only you can access these documents; never shared or used for any other purpose.",
+    "mail": {
+      "title": "Gmail Mailbox (IMAP)",
+      "hint": "Use a Google App Password. Stored encrypted in the database.",
+      "appPassword": "App password",
+      "pdfPasswords": "PDF passwords (comma-separated)",
+      "connect": "Connect mailbox",
+      "test": "Test",
+      "scan": "Scan now",
+      "scanQueued": "Scan started in the background."
+    },
+    "trusted": {
+      "title": "Trusted sources (auto PDF pre-analysis)",
+      "hint": "Domains or emails of labs, clinics, doctors, or VIP contacts.",
+      "namePlaceholder": "e.g. Synlab / Clinic",
+      "domainPlaceholder": "e.g. synlab.co or doctor@clinic.com"
+    },
+    "telegram": {
+      "title": "Link your Telegram chat in Hermes",
+      "hint": "Copy this command and send it in your existing Hermes chat to receive HINTON alerts and use /hinton.",
+      "rotate": "Rotate token",
+      "steps": "Your token is personal and tenant-isolated. No other user can access your data."
+    },
+    "invites": {
+      "title": "Invitations (closed sign-up)",
+      "hint": "Each invited user gets a completely isolated private workspace.",
+      "create": "Create invite link",
+      "linkReady": "Single-use link (valid 15 days):",
+      "revoke": "Revoke",
+      "noPermission": "Only the owner can send invitations."
+    }
+  },
+  "about": {
+    "kicker": "Health · Inbox · Notes · Tasks · Obsidian · Notifications",
+    "title": "About HINTON",
+    "loginLink": "About HINTON",
+    "privacyLink": "Privacy & Habeas Data",
+    "edition": "Private invite-only edition",
+    "heroHeadline": "Hint On: calm, intelligent hints for your inbox, health, and daily life.",
+    "heroBody": "Inspired by Geoffrey Hinton, HINTON is a private, multi-tenant personal assistant built to turn emails, appointments, and lab reports into clear actions without noise or privacy compromises.",
+    "publicBar": {
+      "backToApp": "Back to app",
+      "backToLogin": "Back to sign in"
+    },
+    "tabs": {
+      "overview": "Overview",
+      "security": "Privacy & security",
+      "legal": "Legal framework (Colombia)",
+      "release": "Version"
+    },
+    "creator": {
+      "kicker": "Creator & direct contact",
+      "bio": "Independent personal project built in Colombia by Miguel Clavijo. Private, ad-free, and zero data monetization.",
+      "copy": "Copy email",
+      "copied": "Copied"
+    },
+    "security": {
+      "title": "Strict multi-tenant isolation & zero misuse",
+      "p1": "Every HINTON account is strictly isolated: only you, signing in with your personal credentials, can access your emails, actions, appointments, PDFs, and biomarkers. Nobody else can view your data.",
+      "p2": "Miguel Clavijo will never use, commercially analyze, sell, or share your personal or medical data for any purpose.",
+      "p3": "IMAP credentials, PDF passwords, and national IDs are encrypted at rest (Fernet), and the PII Scrubber masks personal identifiers before any LLM pre-analysis."
+    },
+    "legal": {
+      "title": "Colombian legal framework (Habeas Data & Sensitive Data)",
+      "art15": "Colombian Constitution (Art. 15): upholds your fundamental right to privacy and to know, update, and rectify your personal data.",
+      "ley1581": "Statutory Law 1581 of 2012 & Decree 1377 of 2013 (Arts. 5 & 6 — Sensitive Data): health documents and biomarkers are processed solely with your voluntary opt-in consent for your own private use. You may revoke consent or request permanent deletion free of charge at global.niclami@gmail.com.",
+      "ley1273": "Law 1273 of 2009: protection of data integrity, authenticated access, and personal credential custody.",
+      "medicalTitle": "Medical disclaimer",
+      "medicalBody": "HINTON is a personal informational and appointment-preparation tool. Summaries, biomarker tables, and suggested questions do NOT constitute medical diagnosis, prescription, or professional healthcare advice. Always consult your physician."
+    },
+    "release": {
+      "body": "Phase 1 live: multi-tenant invite-only access, IMAP scanner with SMITH mutual exclusion, PDF unlocking + OCR + PII Scrubber, bidirectional Hermes integration (Telegram + LLM), and responsive ES/EN UI."
+    }
+  }
+}
